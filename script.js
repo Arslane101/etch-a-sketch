@@ -12,11 +12,15 @@ function createGrid(nbsq){
     divs.forEach((div) => {
     div.addEventListener('mousemove', () => {
     div.style["background-color"] = "black"
-    })
+    /*div.style["background-color"] = "rgb(" + Math.random()*255 + " " + Math.random()*255 
+    + " " + Math.random()*255 + ")"  
+    Uncomment the line above for the random colors*/
+})
 }) 
 }
-
 }
+
+
 createGrid(16)
 
 const button = document.querySelector("#reset") 

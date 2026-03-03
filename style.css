@@ -16,6 +16,7 @@ body {
 #square {
     border: solid 2px gray;
     display: flex;
+    box-sizing: border-box;
     aspect-ratio: 1/1;
     
 
